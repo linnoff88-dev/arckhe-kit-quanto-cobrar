@@ -110,4 +110,4 @@ Antes de escolher, faça a conta do valor com a [calculadora](calculadora/). O m
 2. **Desconto não abre conversa.** Se o cliente acha caro, reduza o escopo, não o preço do mesmo escopo.
 3. **Tudo por escrito.** O que está incluso, o que não está, prazo, forma de pagamento e período de ajustes. Os modelos estão em [`proposta/`](proposta/).
 
-Para aprofundar, de graça: aula [Preço é teste](https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/preco/) (Vendas com IA 4) e aula [Solução e preço que escala](https://inematds.github.io/formacao-vendas-ia-consultoria-v72/aulas/solucao-preco/) (Vendas com IA 2).
+Para aprofundar, de graça: aula [Preço é teste](https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/formacao-vendas-ia-primeiro-cliente-v72/aulas/preco/) (Vendas com IA 4) e aula [Solução e preço que escala](https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/formacao-vendas-ia-consultoria-v72/aulas/solucao-preco/) (Vendas com IA 2).

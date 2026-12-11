@@ -1,12 +1,12 @@
 # Pricing Kit (Kit Quanto Cobrar)
 
-[![Pricing Kit](guia/assets/banner-en.jpg)](https://inematds.github.io/kit-quanto-cobrar/guia/en/)
+[![Pricing Kit](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/guia/en/)
 
-**Know how much to charge for an AI automation based on math your client understands: how much the manual task costs today and how much they save.** A free kit from INEMA, with a calculator (spreadsheet and script), pricing models, a one-page proposal, and a prompt that builds the proposal without making up numbers.
+**Know how much to charge for an AI automation based on math your client understands: how much the manual task costs today and how much they save.** A free kit from ARCKHÉ AI, with a calculator (spreadsheet and script), pricing models, a one-page proposal, and a prompt that builds the proposal without making up numbers.
 
 🎬 Video: https://www.youtube.com/watch?v=jwpeuqQN2Jk
 
-📖 Guide: https://inematds.github.io/kit-quanto-cobrar/guia/en/
+📖 Guide: https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/guia/en/
 
 [🇧🇷 Português](README.md) · 🇺🇸 English · [🇪🇸 Español](README.es.md)
 
@@ -38,7 +38,7 @@ The result is a **starting number to test**, not "the price". The multipliers ar
 
 ## How to use it in 5 steps
 
-1. **Download the kit.** Green "Code" button → "Download ZIP" on GitHub, or `git clone https://github.com/inematds/kit-quanto-cobrar`.
+1. **Download the kit.** Green "Code" button → "Download ZIP" on GitHub, or `git clone https://github.com/linnoff88-dev/arckhe-kit-quanto-cobrar`.
 2. **Ask the client.** Who does the task, how much they earn, how many hours per week, how many people, how much the automation will remove, and how much the tools cost.
 3. **Do the math.** In the spreadsheet (see "How to open the spreadsheet") or in the terminal: `python3 calculadora/calcula.py --salario 2200 --encargos 70 --horas-semana 25 --pessoas 2 --automatiza 60 --custo-ferramenta 300 --minhas-horas 40 --minha-hora 80`.
 4. **Choose the model and write the proposal.** Read `modelos-de-cobranca.md`, fill in `proposta/proposta-1-pagina.md` and `proposta/escopo.md`, or use the prompt in `prompts/proposta-com-ia.md`.
@@ -62,7 +62,7 @@ Only change the cells marked ENTRADA (input) (rows 2 to 10). The formulas use on
 
 | # | Step | Command or where | Who |
 |---|---|---|---|
-| 1 | Download the kit | `git clone https://github.com/inematds/kit-quanto-cobrar` | 🧠 |
+| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/arckhe-kit-quanto-cobrar` | 🧠 |
 | 2 | Check the calculator | `python3 calculadora/calcula.py --teste` | ⚙️ |
 | 3 | Gather the numbers with the client | questions from step 2 above | 🧠 |
 | 4 | Calculate cost, savings, and tiers | `calculadora/calcula.py` or `calculadora/custo-da-tarefa.csv` | ⚙️ |
@@ -80,18 +80,18 @@ The kit calculates how much the task costs the client and how much they save, us
 
 ## Related courses and kits
 
-To go deeper, for free, at INEMA:
+To go deeper, for free, at ARCKHÉ AI:
 
-- **Sales with AI 4 · From Zero to Your First Client (Vendas com IA 4 · Do Zero ao Primeiro Cliente)**, lesson "Price is a test" ("Preço é teste"): https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/preco/
-- **Sales with AI 2 · Consulting Playbook (Vendas com IA 2 · Playbook de Consultoria)**, lesson "Solution and pricing that scales" ("Solução e preço que escala"): https://inematds.github.io/formacao-vendas-ia-consultoria-v72/aulas/solucao-preco/
-- **Show Up on Google and ChatGPT Kit (Kit Apareça no Google e no ChatGPT):** https://inematds.github.io/kit-apareca-nas-ias/guia/
-- **30-Day Challenge (Desafio 30 Dias):** https://inematds.github.io/desafio-30-dias/guia/
-- **Photographer Prompt Kit (Kit Prompt Fotógrafo):** https://inematds.github.io/kit-prompt-fotografo/guia/
-- **Faceless Kit (Kit Sem Aparecer):** https://inematds.github.io/kit-sem-aparecer/guia/
-- **Lead Responder (Atende Leads):** https://inematds.github.io/atende-leads/guia/
+- **Sales with AI 4 · From Zero to Your First Client (Vendas com IA 4 · Do Zero ao Primeiro Cliente)**, lesson "Price is a test" ("Preço é teste"): https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/formacao-vendas-ia-primeiro-cliente-v72/aulas/preco/
+- **Sales with AI 2 · Consulting Playbook (Vendas com IA 2 · Playbook de Consultoria)**, lesson "Solution and pricing that scales" ("Solução e preço que escala"): https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/formacao-vendas-ia-consultoria-v72/aulas/solucao-preco/
+- **Show Up on Google and ChatGPT Kit (Kit Apareça no Google e no ChatGPT):** https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/guia/
+- **30-Day Challenge (Desafio 30 Dias):** https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/guia/
+- **Photographer Prompt Kit (Kit Prompt Fotógrafo):** https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/guia/
+- **Faceless Kit (Kit Sem Aparecer):** https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/guia/
+- **Lead Responder (Atende Leads):** https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/guia/
 
-Everything is open and free at [inema.club](https://inema.club).
+Everything is open and free at [arckhe](https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar).
 
 ## License
 
-MIT, © 2026 INEMA. Use, adapt, and share freely. See [LICENSE](LICENSE).
+MIT, © 2026 ARCKHÉ AI. Use, adapt, and share freely. See [LICENSE](LICENSE).

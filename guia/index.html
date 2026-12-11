@@ -5,16 +5,17 @@
 -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quanto Cobrar — kit grátis do INEMA</title>
-<meta name="description" content="Kit grátis do INEMA para saber quanto cobrar por uma automação com IA: planilha que calcula o custo da tarefa, a economia do cliente e três faixas de preço com o seu piso, modelos de cobrança, proposta de uma página e um prompt que não inventa números.">
-<meta property="og:title" content="Quanto Cobrar — kit grátis do INEMA">
-<meta property="og:description" content="Você monta a automação. Na hora do preço, chuta? O kit faz a conta. Grátis no inema.club, direto na internet.">
-<meta property="og:image" content="https://inematds.github.io/kit-quanto-cobrar/guia/assets/banner.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/kit-quanto-cobrar/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/kit-quanto-cobrar/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/kit-quanto-cobrar/guia/es/">
+<title>Quanto Cobrar — kit grátis do ARCKHÉ AI</title>
+<meta name="description" content="Kit grátis do ARCKHÉ AI para saber quanto cobrar por uma automação com IA: planilha que calcula o custo da tarefa, a economia do cliente e três faixas de preço com o seu piso, modelos de cobrança, proposta de uma página e um prompt que não inventa números.">
+<meta property="og:title" content="Quanto Cobrar — kit grátis do ARCKHÉ AI">
+<meta property="og:description" content="Você monta a automação. Na hora do preço, chuta? O kit faz a conta. Grátis no arckhe, direto na internet.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -22,20 +23,20 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;
-    --amb:#FACC15; --amb-t:#FACC15;
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --fill:#6C67BD; --tinta:#0a0a14;
+    --amb:#6C67BD; --amb-t:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
     --ok:#4ade80; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb:#a16207; --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb:#6C67BD; --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --ok:#15803d; --bad:#A83426;
     color-scheme:light;
   }
@@ -46,7 +47,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -59,7 +60,7 @@
   .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -72,11 +73,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .forte{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.05rem,1.9vw,1.3rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.17rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -229,7 +230,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -279,9 +280,7 @@
 
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Seções">
     <a href="#kit">O kit</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#video">Vídeo</a><a href="#prova">Exemplo</a><a href="#relacionados">Cursos</a>
@@ -297,7 +296,7 @@
 <header class="hero" id="top"><div class="wrap">
   <div class="h-top">
     <h1>
-      <span class="marcao"><span class="forte">Quanto cobrar</span> <span class="esp">kit grátis do INEMA</span></span><span class="vh">: </span>
+      <span class="marcao"><span class="forte">Quanto cobrar</span> <span class="esp">kit grátis do ARCKHÉ AI</span></span><span class="vh">: </span>
       <span class="manchete"><span class="l">Você monta a automação.</span> <span class="l">Na hora do preço, chuta?</span> <span class="l"><em>O kit faz a conta.</em></span></span>
     </h1>
     <p class="lead">Chutar baixo é trabalhar de graça; chutar alto assusta o cliente. Este kit grátis calcula quanto a tarefa manual custa hoje para o cliente, quanto ele economiza com a automação e três faixas de preço, já conferindo o seu piso. Você leva uma proposta de uma página com números que ele entende.</p>
@@ -323,7 +322,7 @@
 <!-- ========== EM UMA FRASE ========== -->
 <section id="resumo"><div class="wrap"><div class="col">
   <p class="kicker">Em uma frase</p>
-  <p class="frase"><strong>Você quer cobrar um preço que o cliente aceita e que paga o seu trabalho.</strong> Este kit gratuito do INEMA troca o chute por uma conta que o cliente entende: quanto a tarefa manual custa hoje e quanto ele economiza com a automação. Ele traz quatro partes:</p>
+  <p class="frase"><strong>Você quer cobrar um preço que o cliente aceita e que paga o seu trabalho.</strong> Este kit gratuito do ARCKHÉ AI troca o chute por uma conta que o cliente entende: quanto a tarefa manual custa hoje e quanto ele economiza com a automação. Ele traz quatro partes:</p>
   <ul class="tres-j">
     <li><b>a calculadora</b>: uma planilha que dá o custo da tarefa, a economia e três faixas de preço;</li>
     <li><b>os modelos de cobrança</b>: cinco jeitos de cobrar, com quando usar e as armadilhas;</li>
@@ -570,9 +569,9 @@
   <p class="kicker">Na prática</p>
   <h2>Para começar, abra a planilha</h2>
   <ol class="tres">
-    <li><p>Abra a <a href="https://github.com/inematds/kit-quanto-cobrar/blob/main/calculadora/custo-da-tarefa.csv" target="_blank" rel="noopener">planilha no GitHub</a> e baixe o arquivo pelo botão de download. Abra pela importação, não com dois cliques: no Google Sheets, Arquivo → Importar → Upload, separador "Vírgula"; no LibreOffice, Arquivo → Abrir, marcando "Vírgula" e "Avaliar fórmulas".</p></li>
+    <li><p>Abra a <a href="https://github.com/linnoff88-dev/arckhe-kit-quanto-cobrar/blob/main/calculadora/custo-da-tarefa.csv" target="_blank" rel="noopener">planilha no GitHub</a> e baixe o arquivo pelo botão de download. Abra pela importação, não com dois cliques: no Google Sheets, Arquivo → Importar → Upload, separador "Vírgula"; no LibreOffice, Arquivo → Abrir, marcando "Vírgula" e "Avaliar fórmulas".</p></li>
     <li><p>Troque só as células marcadas com ENTRADA (linhas 2 a 10) pelos números do cliente e pelos seus. Os resultados aparecem embaixo, sozinhos. Depois salve como planilha (.xlsx ou .ods).</p></li>
-    <li><p>Escolha uma faixa acima do seu piso e preencha a <a href="https://github.com/inematds/kit-quanto-cobrar/blob/main/proposta/proposta-1-pagina.md" target="_blank" rel="noopener">proposta de uma página</a>. Se quiser ajuda, cole os números no <a href="https://github.com/inematds/kit-quanto-cobrar/blob/main/prompts/proposta-com-ia.md" target="_blank" rel="noopener">prompt do kit</a>, no ChatGPT ou no Claude.</p></li>
+    <li><p>Escolha uma faixa acima do seu piso e preencha a <a href="https://github.com/linnoff88-dev/arckhe-kit-quanto-cobrar/blob/main/proposta/proposta-1-pagina.md" target="_blank" rel="noopener">proposta de uma página</a>. Se quiser ajuda, cole os números no <a href="https://github.com/linnoff88-dev/arckhe-kit-quanto-cobrar/blob/main/prompts/proposta-com-ia.md" target="_blank" rel="noopener">prompt do kit</a>, no ChatGPT ou no Claude.</p></li>
   </ol>
 
   <h3 class="vh">Fazer junto com a IA</h3>
@@ -582,14 +581,14 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
     </div>
-<pre id="pedidoTxt">Leia o repositório https://github.com/inematds/kit-quanto-cobrar (o README, o exemplos.md, o modelos-de-cobranca.md e a pasta proposta). Vou montar o preço de uma automação para um cliente. Me faça, uma de cada vez, as perguntas da calculadora: salário de quem faz a tarefa, encargos, horas por semana, quantas pessoas, quanto a automação tira, custo mensal das ferramentas, minhas horas para implantar e quanto vale a minha hora. Com as minhas respostas, rode a calculadora do kit e me explique em linguagem simples o custo da tarefa, a economia e as três faixas, dizendo se alguma fica abaixo do meu piso. Não invente nenhum número: o que faltar, pergunte. Depois me ajude a escolher o modelo de cobrança e monte a proposta de uma página e o escopo com os modelos do kit, com a tabela "Número na proposta · De onde veio". Não envie nada a ninguém e não mude nenhum arquivo meu antes do meu sim.</pre>
+<pre id="pedidoTxt">Leia o repositório https://github.com/linnoff88-dev/arckhe-kit-quanto-cobrar (o README, o exemplos.md, o modelos-de-cobranca.md e a pasta proposta). Vou montar o preço de uma automação para um cliente. Me faça, uma de cada vez, as perguntas da calculadora: salário de quem faz a tarefa, encargos, horas por semana, quantas pessoas, quanto a automação tira, custo mensal das ferramentas, minhas horas para implantar e quanto vale a minha hora. Com as minhas respostas, rode a calculadora do kit e me explique em linguagem simples o custo da tarefa, a economia e as três faixas, dizendo se alguma fica abaixo do meu piso. Não invente nenhum número: o que faltar, pergunte. Depois me ajude a escolher o modelo de cobrança e monte a proposta de uma página e o escopo com os modelos do kit, com a tabela "Número na proposta · De onde veio". Não envie nada a ninguém e não mude nenhum arquivo meu antes do meu sim.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
 
   <div class="cartoes3">
-    <div class="bloco"><h3>Quer só entender, sem baixar nada?</h3><p class="mut">Leia os <a href="https://github.com/inematds/kit-quanto-cobrar/blob/main/exemplos.md" target="_blank" rel="noopener">dois exemplos calculados</a> e os <a href="https://github.com/inematds/kit-quanto-cobrar/blob/main/modelos-de-cobranca.md" target="_blank" rel="noopener">modelos de cobrança</a> direto no GitHub. Não há versão online da calculadora.</p></div>
-    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: é uma pasta com a planilha, textos e modelos. Está no repositório <a href="https://github.com/inematds/kit-quanto-cobrar" target="_blank" rel="noopener">github.com/inematds/kit-quanto-cobrar</a>.</p></div>
-    <div class="bloco"><h3>É técnico?</h3><p class="mut">Quem prefere o terminal tem o calcula.py, a mesma conta num pequeno programa em Python, sem instalar nada. O comando, o teste das fórmulas e o processo completo estão no <a href="https://github.com/inematds/kit-quanto-cobrar#readme" target="_blank" rel="noopener">README</a>.</p></div>
+    <div class="bloco"><h3>Quer só entender, sem baixar nada?</h3><p class="mut">Leia os <a href="https://github.com/linnoff88-dev/arckhe-kit-quanto-cobrar/blob/main/exemplos.md" target="_blank" rel="noopener">dois exemplos calculados</a> e os <a href="https://github.com/linnoff88-dev/arckhe-kit-quanto-cobrar/blob/main/modelos-de-cobranca.md" target="_blank" rel="noopener">modelos de cobrança</a> direto no GitHub. Não há versão online da calculadora.</p></div>
+    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: é uma pasta com a planilha, textos e modelos. Está no repositório <a href="https://github.com/linnoff88-dev/arckhe-kit-quanto-cobrar" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-kit-quanto-cobrar</a>.</p></div>
+    <div class="bloco"><h3>É técnico?</h3><p class="mut">Quem prefere o terminal tem o calcula.py, a mesma conta num pequeno programa em Python, sem instalar nada. O comando, o teste das fórmulas e o processo completo estão no <a href="https://github.com/linnoff88-dev/arckhe-kit-quanto-cobrar#readme" target="_blank" rel="noopener">README</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -691,7 +690,7 @@
     <p class="piso mut">Seu custo de implantação: R$ 2.400,00 · piso com margem de 35%: <strong>R$ 3.692,31</strong>.</p>
     <p class="analogia ensina"><b>O que este exemplo ensina:</b> com menos horas por pessoa, mas uma parte maior automatizada e uma ferramenta mais barata, a economia líquida passa a da clínica. As três faixas ficam acima do piso; para um primeiro cliente sem caso parecido, comece pela conservadora ou pela provável e teste.</p>
   </div>
-  <p class="sub">As saídas completas, sem edição, estão em <a href="https://github.com/inematds/kit-quanto-cobrar/blob/main/exemplos.md" target="_blank" rel="noopener">exemplos.md</a>.</p>
+  <p class="sub">As saídas completas, sem edição, estão em <a href="https://github.com/linnoff88-dev/arckhe-kit-quanto-cobrar/blob/main/exemplos.md" target="_blank" rel="noopener">exemplos.md</a>.</p>
 </div></section>
 
 <!-- ========== CURSOS E KITS RELACIONADOS ========== -->
@@ -699,13 +698,13 @@
   <p class="kicker">Cursos e kits relacionados</p>
   <h2>Para ir mais fundo, de graça</h2>
   <div class="rel">
-    <div><span class="tipo">Curso</span><b><a href="https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/" target="_blank" rel="noopener">Vendas com IA 4 · Do Zero ao Primeiro Cliente</a></b><span class="d">Inclui a aula <a href="https://inematds.github.io/formacao-vendas-ia-primeiro-cliente-v72/aulas/preco/" target="_blank" rel="noopener">"Preço é teste"</a>.</span></div>
-    <a href="https://inematds.github.io/formacao-vendas-ia-consultoria-v72/" target="_blank" rel="noopener"><span class="tipo">Curso</span><b>Vendas com IA 2 · Playbook de Consultoria</b><span class="d">Formação grátis do INEMA sobre vender consultoria com IA.</span></a>
-    <a href="https://inematds.github.io/kit-apareca-nas-ias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Apareça no Google e no ChatGPT</b><span class="d">Seu site fácil de achar no Google e de ler pelas IAs.</span></a>
-    <a href="https://inematds.github.io/desafio-30-dias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Desafio 30 Dias</b><span class="d">Uma tarefa por dia até o primeiro cliente de automação.</span></a>
-    <a href="https://inematds.github.io/kit-prompt-fotografo/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Prompt Fotógrafo</b><span class="d">Peça a imagem de IA como um fotógrafo pede.</span></a>
-    <a href="https://inematds.github.io/kit-sem-aparecer/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Sem Aparecer</b><span class="d">Kit grátis do INEMA.</span></a>
-    <a href="https://inematds.github.io/atende-leads/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Atende Leads</b><span class="d">Atende os leads do WhatsApp e passa para uma pessoa na hora certa.</span></a>
+    <div><span class="tipo">Curso</span><b><a href="https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/formacao-vendas-ia-primeiro-cliente-v72/" target="_blank" rel="noopener">Vendas com IA 4 · Do Zero ao Primeiro Cliente</a></b><span class="d">Inclui a aula <a href="https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/formacao-vendas-ia-primeiro-cliente-v72/aulas/preco/" target="_blank" rel="noopener">"Preço é teste"</a>.</span></div>
+    <a href="https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/formacao-vendas-ia-consultoria-v72/" target="_blank" rel="noopener"><span class="tipo">Curso</span><b>Vendas com IA 2 · Playbook de Consultoria</b><span class="d">Formação grátis do ARCKHÉ AI sobre vender consultoria com IA.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Apareça no Google e no ChatGPT</b><span class="d">Seu site fácil de achar no Google e de ler pelas IAs.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Desafio 30 Dias</b><span class="d">Uma tarefa por dia até o primeiro cliente de automação.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Prompt Fotógrafo</b><span class="d">Peça a imagem de IA como um fotógrafo pede.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Sem Aparecer</b><span class="d">Kit grátis do ARCKHÉ AI.</span></a>
+    <a href="https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Atende Leads</b><span class="d">Atende os leads do WhatsApp e passa para uma pessoa na hora certa.</span></a>
   </div>
 </div></section>
 
@@ -726,7 +725,7 @@
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
   <h2>E a tarefa do seu cliente: quanto ela custa hoje?</h2>
-  <p>Faça a conta com o kit, grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
+  <p>Faça a conta com o kit, grátis no <a href="https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar" target="_blank" rel="noopener">arckhe</a>, direto na internet.</p>
   <div class="cta"><a class="btn" href="#comecar">Ir para a planilha</a></div>
 </div></section>
 
@@ -734,9 +733,9 @@
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Quanto Cobrar · kit do INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/kit-quanto-cobrar" target="_blank" rel="noopener">GitHub</a>
+    <span>Quanto Cobrar · kit do ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-kit-quanto-cobrar" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-kit-quanto-cobrar" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

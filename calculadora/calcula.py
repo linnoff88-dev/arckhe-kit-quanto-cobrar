@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Kit Quanto Cobrar (INEMA) — calculadora do custo da tarefa manual e das faixas de preço.
+"""Kit Quanto Cobrar (ARCKHÉ AI) — calculadora do custo da tarefa manual e das faixas de preço.
 
 Python puro, sem dependências. Valores em R$.
 
